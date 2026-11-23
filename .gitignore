@@ -1,0 +1,73 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Scraper & browser automation caches, sessions, cookies
+.playwright/
+chromedriver*
+geckodriver*
+cookies/
+*.cookie
+session*.json
+instagram_session*
+*.session
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+*.env
+*.pem
+*.key
+credentials.json
+token.json
+
+# Logs & temp data
+*.log
+*.sqlite
+*.db
+output/
+data/
+*.csv
+*.jsonl
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
